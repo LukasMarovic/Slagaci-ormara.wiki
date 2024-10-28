@@ -1,6 +1,8 @@
-# Obrasci uporabe
-## Visokorazinski dijagram obrazaca uporabe cijelog sustava
+# Dijagram obrazaca uporabe
+![](https://raw.githubusercontent.com/LukasMarovic/Slagaci-ormara/refs/heads/devdoc/Dokumentacija/use%20case%20diagram%20users.png)
 
-## Dijagram obrazaca uporabe za ključne funkcionalnosti
-
-## Dijagram obrazaca uporabe za korisnike
+# Sekvencijski dijagrami
+### Prijava registriranog korisnika
+![Prijava registriranog korisnika](https://raw.githubusercontent.com/LukasMarovic/Slagaci-ormara/refs/heads/devdoc/Dokumentacija/Prijava%20sekv.png)
+### Dodavanje ormara
+![Dodavanje ormara](https://raw.githubusercontent.com/LukasMarovic/Slagaci-ormara/refs/heads/devdoc/Dokumentacija/Dodavanje%20ormara.png)
