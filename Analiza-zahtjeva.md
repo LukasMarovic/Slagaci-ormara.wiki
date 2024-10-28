@@ -11,70 +11,70 @@
       <td>F-001</td>
       <td>Mogućnost registracije i prijave korisnika</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Neregistrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-002</td>
       <td>Podržava rad tri tipa korisnika - registriranih, neregistriranih te oglašivača</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Sustav</td>
       <td></td>
    </tr>
    <tr>
       <td>F-003</td>
       <td>Registrirani korisnici mogu dodavati i uklanjati bilo koji broj virtualnih ormara</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Registrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-004</td>
       <td>Interaktivno sučelje za interakciju s ormarom</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Registrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-005</td>
       <td>Ormarima se može mijenjati struktura - dodavanje polica, ladica, šipka za odjeću</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Registrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-006</td>
       <td>U ormare se mogu dodavati i uklanjati artikli odjeće i obuće</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Registrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-007</td>
       <td>Artikli imaju karakteristike prema kojima se može pretraživati</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Registrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-008</td>
       <td>Aplikacija predlaže odjevnu kombinaciju na temelju zadanih kriterija te vremenskih uvjeta kod geolokacije korisnika</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Registrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-009</td>
       <td>Artikli mogu biti označeni za dijeljenje što ih čini vidljivima za sve vrste korisnika</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Registrirani korisnik</td>
       <td></td>
    </tr>
    <tr>
       <td>F-010</td>
       <td>Oglašivači mogu na svojim profilima nuditi odjeću i obuću te se oglašavaju na profilima registriranih korisnika</td>
       <td>Visok</td>
-      <td>Zahtjev dionika</td>
+      <td>Oglašivač</td>
       <td></td>
    </tr>
 </table>
