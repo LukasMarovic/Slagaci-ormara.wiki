@@ -16,7 +16,7 @@
 * Sudionici: Neregistrirani i registrirani korisnik
 * Preduvjet: 
 * Opis osnovnog tijeka:
-> 1. Prikaz svih artikala
+> 1. Prikaz svih artikala na početnoj stranici
 ### UC 3 - Pretraživanje po karakteristikama
 * Glavni sudionik: Neregistrirani i registrirani korisnik
 * Cilj: Pretraživanje svih artikala po zadanim kriterijima
