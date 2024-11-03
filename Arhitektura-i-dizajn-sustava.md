@@ -48,5 +48,5 @@
 * šifraKorisnika
 
 ### Objavljuje
-* šifraArtikla
+* šifraArtikla (primarni ključ)
 * šifraOglašivača
