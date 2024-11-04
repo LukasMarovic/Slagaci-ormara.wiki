@@ -1,52 +1,63 @@
 # Baza Podataka
-(dodaj sliku)
+## ER dijagram
+![ER Dijagram](https://raw.githubusercontent.com/LukasMarovic/Slagaci-ormara/refs/heads/devdoc/Dokumentacija/Virtualni%20ormar%20ER%20dijagram.png)
+## Relacijski dijagram
+![Relacijski dijagram](https://raw.githubusercontent.com/LukasMarovic/Slagaci-ormara/refs/heads/devdoc/Dokumentacija/Virtualni%20ormar%20Relacijski%20dijagram.png)
 ## Opis tablica
 ### Registrirani korisnik
-* šifraKorisnika (primarni ključ)
+* sifKorisnika (primarni ključ)
 * imeKorisnika
-* prezimeKorisnika
 * geolokacija
-* E-mail adresa (sekundarni ključ)
-* Šifra
+* email (sekundarni ključ)
+* lozinka
 
 ### Oglašivač
-* šifraOglašivača (primarni ključ)
-* imeOglašivača
-* E-mail adresa (sekundarni ključ)
-* Šifra
+* sifOglasivaca (primarni ključ)
+* imeOglasivaca
+* email (sekundarni ključ)
+* lozinka
+* logo
 
 ### Ormar
-* šifraOrmara (primarni ključ)
-* imeOrmara
-* strukturaOrmara
+* sifOrmara (primarni ključ)
+* nazivOrmara
+
+### Lokacija
+* sifOrmara (primarni ključ)
+* brojLokacije (primarni ključ)
+* vrstaLokacije
 
 ### Artikl
-* šifraArtikla (primarni ključ)
+* sifArtikla (primarni ključ)
 * nazivArtikla
 * slikaArtikla
-* općaKategorija
-* kategorijaGodišnjegDoba
-* kategorijaLežernosti
+* opcaKategorija
+* kategorijaGodDoba
+* kategorijaLezernosti
 * glavnaBoja
 * sporednaBoja
 * stanjeArtikla
 
 ### Odjeća
-* šifraArtikla (primarni ključ)
+* sifArtikla (primarni ključ)
 
 ### Obuća
-* šifraArtikla (primarni ključ)
+* sifArtikla (primarni ključ)
 * kategorijaOtvorenosti
 
 ### NalaziSeU
-* šifraOrmara (primarni ključ)
-* šifraArtikla (primarni ključ)
-* lokacijaUOrmaru
+* sifOrmara (primarni ključ)
+* sifArtikla (primarni ključ)
+* brojLokacije
 
 ### Posjeduje
-* šifraOrmara (primarni ključ)
-* šifraKorisnika
+* sifOrmara (primarni ključ)
+* sifKorisnika
 
 ### Objavljuje
-* šifraArtikla (primarni ključ)
-* šifraOglašivača
+* sifArtikla (primarni ključ)
+* sifOglašivača
+
+### ImaLokaciju
+* sifOrmara (primarni ključ)
+* brojLokacije (primarni ključ)
