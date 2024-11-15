@@ -9,6 +9,13 @@
 ##### Ime tima: Slagači ormara
 ##### Nastavnik: Vlado Sruk
 
+# Web aplikacija
+Front-end: [https://closetly-721y.onrender.com/](https://closetly-721y.onrender.com/)
+
+Back-end: [https://ormarbackend.onrender.com/](https://ormarbackend.onrender.com/)
+
+Inicijalno pokretanje stranice zahtjeva nekoliko minuta jer je servis deployan na besplatnu verziju Rendera, pa se nakon nekog vremena automatski izgasi i zahtjeva ponovno pokretanje.
+
 ## Članovi tima:
 - **Lukas Marović** (voditelj/back-end/deployment)
 - **Toni Bajan** (back-end)
