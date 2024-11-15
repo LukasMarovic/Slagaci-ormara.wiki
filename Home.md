@@ -16,6 +16,11 @@ Back-end: [https://ormarbackend.onrender.com/](https://ormarbackend.onrender.com
 
 Inicijalno pokretanje stranice zahtjeva nekoliko minuta jer je servis deployan na besplatnu verziju Rendera, pa se nakon nekog vremena automatski izgasi i zahtjeva ponovno pokretanje.
 
+Implementirano:
+* Home page
+* Login/Register funkcionalnost
+* Prikazivanje 8 nasumičnih artikala iz baze pri svakom refreshu
+
 ## Članovi tima:
 - **Lukas Marović** (voditelj/back-end/deployment)
 - **Toni Bajan** (back-end)
