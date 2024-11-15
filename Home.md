@@ -10,7 +10,7 @@
 ##### Nastavnik: Vlado Sruk
 
 ## Članovi tima:
-- **Lukas Marović** (voditelj/back-end)
+- **Lukas Marović** (voditelj/back-end/deployment)
 - **Toni Bajan** (back-end)
 - **Maja Miličević** (baza podataka i dokumentacija)
 - **Lara Šimić** (baza podataka i dokumentacija)
