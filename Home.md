@@ -8,3 +8,12 @@
 ##### Tim: <TG03.3>
 ##### Ime tima: Slagači ormara
 ##### Nastavnik: Vlado Sruk
+
+## Članovi tima:
+- **Lukas Marović** (voditelj/back-end)
+- **Toni Bajan** (back-end)
+- **Maja Miličević** (baza podataka i dokumentacija)
+- **Lara Šimić** (baza podataka i dokumentacija)
+- **Dražen Pešut** (front-end)
+- **Filip Vrbanac** (front-end)
+- **Patrik Kapetan** (front-end)
