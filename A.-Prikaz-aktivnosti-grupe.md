@@ -68,7 +68,7 @@ Rad na backendu. Stvaranje klase za svaku tablicu iz baze podataka, stvaranje se
 ## Maja Miličević
 Izrada baze u pgAdminu, izrada inicijalnih korisnika i oglašivača te njihovo dodavanje u bazu, osmišljavanje kategorije za pretraživanje, punjenje baze
 
-Rad i popravci nad bazom podataka. Rjesavanje vecine dokumentacije. Bilježenje sastanaka. Ispravak ER dijagrama. Uređivanje wiki.
+Rad i popravci nad bazom podataka. Rjesavanje vecine dokumentacije i uređivanje wiki. Praćenje i bilježenje sastanaka. Ispravak ER dijagrama.  
 
 ## Lara Šimić
 Dokumentacija za opis projekta, er dijagram baze podataka, punjenje baze
@@ -83,3 +83,5 @@ Rad na front-endu: Izrada advertiser i advertiser cards komponenta i stranice za
 
 ## Patrik Kapetan
 Dizajn stranice za neregistrirane korisnike i stranice za registraciju i login, dokumentacija za arhitekturu sustava
+
+Dizajn stranica za registriranog korisnika, oglasivaca, opcenitu pretragu artikala, pretragu oglasivaca i pretragu artikala pojedinog oglasivaca. Dizajn prikaza ormara i kartica za artikle unutar ormara. Dokumentacija dijagrama za dinamicko ponasanje aplikacije
