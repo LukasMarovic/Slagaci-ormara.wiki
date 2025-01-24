@@ -62,8 +62,13 @@ Povezao back-end i front-end, deployao web aplikaciju na render, napravio wiki i
 ## Toni Bajan
 Detaljno proučio Spring Boot te napravio prvu inačicu koda za back-end na koju se kasnije nadograđivalo. Izrada Article i Ormar klase, postavljanje ArticleController-a, OrmarController-a i njihovih servisa. Implementirao bazu u back-end i prikazivanje 8 nasumičnih artikala
 
+Rad na backendu. Stvaranje klase za svaku tablicu iz baze podataka, stvaranje servisa i kontrolera za skoro svaku klasu, uređivanje baze podataka da bolje podnosi edge caseove. Također sam napravio Scrapper klasu za povlačenje artikala odjeće i obuće sa interneta kako bi se dodali u bazu podataka, napravio UsersGenerator klasu koja generira 500 jedinstvenih korisnika, oglašivača i registriranih korisnika, također za popunjenje baze i napravio sam ClosetGenerator za stvaranje ormara za registrirane korisnike koji se također popune artiklima koji su dodani sa Scrapperom. Rad na testovima za Servise.
+
+
 ## Maja Miličević
 Izrada baze u pgAdminu, izrada inicijalnih korisnika i oglašivača te njihovo dodavanje u bazu, osmišljavanje kategorije za pretraživanje, punjenje baze
+
+Rad i popravci nad bazom podataka. Rjesavanje vecine dokumentacije. Bilježenje sastanaka. Ispravak ER dijagrama. Uređivanje wiki.
 
 ## Lara Šimić
 Dokumentacija za opis projekta, er dijagram baze podataka, punjenje baze
