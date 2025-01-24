@@ -76,6 +76,8 @@ Dokumentacija za opis projekta, er dijagram baze podataka, punjenje baze
 ## Dražen Pešut
 Rad na front-endu: Izrada svih komponenti naslovne stranice osim advertiser i advertiser cards
 
+Napravio stranicu za neregistriranog korisnika sve osim dijela za registricaju oglasivaca, stranica registriranog korisnika sve osim funkcionalnosti otvaranja ormara i dodavanja artikala, stranica za registriranog oglasivaca, stranica za rezultate pretrazivanje artikala, stranica za pregled oglasa od nekog oglasivaca pritiskom na logo
+
 ## Filip Vrbanac
 Rad na front-endu: Izrada advertiser i advertiser cards komponenta i stranice za login/register.
 
