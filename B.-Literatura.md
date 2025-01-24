@@ -1,1 +1,7 @@
-#blabla
+1. Programski inžinjerstvo, FER ZEMRIS: [https://www.fer.unizg.hr/predmet/proinz](https://www.fer.unizg.hr/predmet/proinz)
+2. ChatGPT: [https://chatgpt.com](https://chatgpt.com)
+3. Baze podataka, FER ZPR:[https://www.fer.unizg.hr/predmet/bazpod](https://www.fer.unizg.hr/predmet/bazpod)
+4. ERDPlus: [https://erdplus.com](https://erdplus.com)
+5. Spring Boot-a: [https://www.youtube.com/watch?v=QuvS_VLbGko&t=1771s](https://www.youtube.com/watch?v=QuvS_VLbGko&t=1771s)
+6. Scrapper: [https://www.youtube.com/watch?v=wrFXBV4MwvI](https://www.youtube.com/watch?v=wrFXBV4MwvI)
+7. JUnit I Mockito: [https://www.youtube.com/watch?v=kXhYu939_5s](https://www.youtube.com/watch?v=kXhYu939_5s)
