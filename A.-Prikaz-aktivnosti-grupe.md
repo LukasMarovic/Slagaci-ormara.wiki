@@ -76,12 +76,14 @@ Dokumentacija za opis projekta, er dijagram baze podataka, punjenje baze
 ## Dražen Pešut
 Rad na front-endu: Izrada svih komponenti naslovne stranice osim advertiser i advertiser cards
 
-Napravio stranicu za neregistriranog korisnika sve osim dijela za registricaju oglasivaca, stranica registriranog korisnika sve osim funkcionalnosti otvaranja ormara i dodavanja artikala, stranica za registriranog oglasivaca, stranica za rezultate pretrazivanje artikala, stranica za pregled oglasa od nekog oglasivaca pritiskom na logo
+Napravio stranicu za neregistriranog korisnika sve osim dijela za registricaju oglasivaca, stranica registriranog korisnika sve osim funkcionalnosti otvaranja ormara i dodavanja artikala, stranica za registriranog oglasivaca, stranica za rezultate pretrazivanje artikala, stranica za pregled oglasa od nekog oglasivaca pritiskom na logo.
 
 ## Filip Vrbanac
 Rad na front-endu: Izrada advertiser i advertiser cards komponenta i stranice za login/register.
 
+Na neregistriranoj stranici kreirao karticu za oglašivača. Na registriranoj stranici implementirao funkcionalnosti koje uključuju generiranje ormara, dodavanje artikala u ormare, pregled artikala unutar ormara te mogućnost izmjene postojećih artikala. Razvio stranice za login i registraciju korisnika.
+
 ## Patrik Kapetan
 Dizajn stranice za neregistrirane korisnike i stranice za registraciju i login, dokumentacija za arhitekturu sustava
 
-Dizajn stranica za registriranog korisnika, oglasivaca, opcenitu pretragu artikala, pretragu oglasivaca i pretragu artikala pojedinog oglasivaca. Dizajn prikaza ormara i kartica za artikle unutar ormara. Dokumentacija dijagrama za dinamicko ponasanje aplikacije
+Dizajn stranica za registriranog korisnika, oglasivaca, opcenitu pretragu artikala, pretragu oglasivaca i pretragu artikala pojedinog oglasivaca. Dizajn prikaza ormara i kartica za artikle unutar ormara. Dokumentacija dijagrama za dinamicko ponasanje aplikacije.
