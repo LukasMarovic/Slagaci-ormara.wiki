@@ -71,7 +71,9 @@ Izrada baze u pgAdminu, izrada inicijalnih korisnika i oglašivača te njihovo d
 Rad i popravci nad bazom podataka. Rjesavanje vecine dokumentacije i uređivanje wiki. Praćenje i bilježenje sastanaka. Ispravak ER dijagrama.  
 
 ## Lara Šimić
-Rad na većini dokumentacije i uređivanje wiki. Osmišljavanje baze podataka, izrada baze u pgAdminu, izrada inicijalnih korisnika i oglašivača te njihovo dodavanje u bazu i osmišljavanje kategorije za pretraživanje. Praćenje rada i sastanaka.
+Osmišljavanje baze podataka, izrada baze u pgAdminu, izrada inicijalnih korisnika i oglašivača te njihovo dodavanje u bazu i osmišljavanje kategorije za pretraživanje. Praćenje rada i sastanaka. Rad na opisu projekta i ER dijagramima.
+
+Rad na većini dokumentacije i uređivanje wiki. Popravak početne dokumentacije, Kreiranje dijagrama. 
 
 ## Dražen Pešut
 Rad na front-endu: Izrada svih komponenti naslovne stranice osim advertiser i advertiser cards
