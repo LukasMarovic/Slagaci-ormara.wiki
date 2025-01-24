@@ -88,4 +88,4 @@ Na neregistriranoj stranici kreirao karticu za oglašivača. Na registriranoj st
 ## Patrik Kapetan
 Dizajn stranice za neregistrirane korisnike i stranice za registraciju i login, dokumentacija za arhitekturu sustava
 
-Dizajn stranica za registriranog korisnika, oglašivača, općenitu pretragu artikala, pretragu oglašivača i pretragu artikala pojedinog oglašivaca. Dizajn prikaza ormara i kartica za artikle unutar ormara. Dokumentacija dijagrama za dinamičko ponasanje aplikacije.
+Dizajn stranica za registriranog korisnika, oglašivača, općenitu pretragu artikala, pretragu oglašivača i pretragu artikala pojedinog oglašivaca. Dizajn prikaza ormara i kartica za artikle unutar ormara. Dokumentacija dijagrama za dinamičko ponašanje aplikacije.
