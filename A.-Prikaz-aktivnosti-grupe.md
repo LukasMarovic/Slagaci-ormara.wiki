@@ -58,7 +58,8 @@
 
 # Izvještaj rada članova
 ## Lukas Marović
-Povezao back-end i front-end, deployao web aplikaciju na render, napravio wiki i doradio dokumentaciju, napravio workflowove za redeployment, dodao funkcionalnost za login/register i prikazivanje 8 nasumičnih artikala na backend, implementirao bazu u back-end
+Povezao back-end i front-end, deployao web aplikaciju na render, napravio wiki i doradio dokumentaciju, napravio workflowove za redeployment, dodao funkcionalnost za login/register i prikazivanje 8 nasumičnih artikala na backend, implementirao bazu u back-end. Dodao queryje za bazu kojom se koriste servisi i kontroleri. Dodao i podesio fetch requestove s front-enda na back-end radi komunikacije. Implementirao sessione za autentifikaciju.
+
 ## Toni Bajan
 Detaljno proučio Spring Boot te napravio prvu inačicu koda za back-end na koju se kasnije nadograđivalo. Izrada Article i Ormar klase, postavljanje ArticleController-a, OrmarController-a i njihovih servisa. Implementirao bazu u back-end i prikazivanje 8 nasumičnih artikala
 
