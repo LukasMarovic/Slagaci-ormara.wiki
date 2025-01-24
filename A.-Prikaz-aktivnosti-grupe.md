@@ -26,6 +26,35 @@
 * Teme sastanka
 > * sklapanje svih dijelova u cjelinu
 > * popravci završnih detalja
+## 6. Sastanak
+* Datum: 5. Siječnja 2025.
+* Prisustvovali: Filip Vrbanac, Patrik Kapetan, Dražen Pešut 
+* Teme sastanka
+> * stranica za registriranog korisnika
+## 7. Sastanak
+* Datum: 9. Siječnja 2025.
+* Prisustvovali: Lara Šimić, Lukas Marović, Toni Bajan, Filip Vrbanac, Maja Miličević
+* Teme sastanka
+> * općeniti dogovori za nastavak rada na projektu
+## 8. Sastanak
+* Datum: 12. Siječnja 2025.
+* Prisustvovali: Lara Šimić, Lukas Marović, Toni Bajan, Filip Vrbanac, Dražen Pešut, Maja Miličević
+* Teme sastanka
+> * frontend pokazao što su napravili
+> * razgovori o tome što još treba napraviti
+## 9. Sastanak
+* Datum: 13. Siječnja 2025.
+* Prisustvovali: Dražen Pešut, Maja Miličević
+* Teme sastanka
+> * usklađivanje filtera za pretraživanje s bazom
+## 10. Sastanak
+* Datum: 21. Siječnja 2025.
+* Prisustvovali: svi
+* Teme sastanka
+> * rješavanje problema na front-endu
+> * rješavanje problema na back-endu
+> * raspodjela ostatka posla
+
 
 # Izvještaj rada članova
 ## Lukas Marović
