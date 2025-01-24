@@ -6,5 +6,8 @@
 6. Scrapper tutorial: [https://www.youtube.com/watch?v=wrFXBV4MwvI](https://www.youtube.com/watch?v=wrFXBV4MwvI)
 7. JUnit I Mockito tutorial: [https://www.youtube.com/watch?v=kXhYu939_5s](https://www.youtube.com/watch?v=kXhYu939_5s)
 8. React Bootstrap dokumentacija: [https://react-bootstrap.github.io](https://react-bootstrap.github.io)
-9. React tutorial: [https://www.w3schools.com/react/](https://www.w3schools.com/react/)
+9. React tutoriali: [https://www.w3schools.com/react/](https://www.w3schools.com/react/), [https://www.youtube.com/watch?v=CgkZ7MvWUAA](https://www.youtube.com/watch?v=CgkZ7MvWUAA)
 10. CSS Bootstrap dokumentacija: [https://getbootstrap.com](https://getbootstrap.com) 
+11. Definiranje principa dizajna projekta: [https://help.figma.com/hc/en-us/articles/14552740206743-Lesson-2-Define-your-design-system](https://help.figma.com/hc/en-us/articles/14552740206743-Lesson-2-Define-your-design-system)
+12. Izgradnja dizajna: [https://help.figma.com/hc/en-us/articles/14548865734679-Lesson-3-Build-your-design-system](https://help.figma.com/hc/en-us/articles/14548865734679-Lesson-3-Build-your-design-system)
+
